@@ -1,4 +1,4 @@
-# Design Guidelines — Lexica
+# Design Guidelines — Vocabulary Flashcard
 
 ## 1. Color Tokens
 
@@ -232,7 +232,7 @@ button hover:      background color, 150ms ease
 
 ```
 ┌─────────────────────────────────┐
-│  Lexica          [dark toggle]  │
+│ Vocabulary Flashcard   [toggle] │
 │                                 │
 │         ┌─────────────┐         │
 │         │  CARD FRONT │         │

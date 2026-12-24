@@ -11,7 +11,7 @@ export const TopBar = ({ children }: TopBarProps) => (
 			className="font-semibold text-(--color-text-primary) text-[22px] tracking-[-0.02em] opacity-85"
 			style={{ fontFamily: "var(--font-display)", pointerEvents: "auto" }}
 		>
-			Lexica
+			Vocabulary Flashcard
 		</span>
 		<div style={{ pointerEvents: "auto" }}>{children}</div>
 	</header>

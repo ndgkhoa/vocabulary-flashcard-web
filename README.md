@@ -1,4 +1,4 @@
-# Lexica
+# vocabulary-flashcard-web
 
 A minimal flashcard app for vocabulary learning — flip cards, hear pronunciation, and shuffle your word list.
 

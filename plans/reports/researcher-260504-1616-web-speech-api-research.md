@@ -1,6 +1,6 @@
 # Web Speech API (SpeechSynthesis) Research Report
 
-**Date:** 2026-05-04 | **CWD:** /Users/nguyendangkhoa/workspace/personal/lexica
+**Date:** 2026-05-04 | **CWD:** /Users/nguyendangkhoa/workspace/personal/vocabulary-flashcard-web
 
 ## Executive Summary
 
