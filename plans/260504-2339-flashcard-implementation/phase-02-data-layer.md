@@ -2,7 +2,7 @@
 
 ## Context Links
 - Word data shape: see plan.md "Word data shape"
-- Wireframe sample words: `/Users/nguyendangkhoa/workspace/personal/lexica/docs/wireframe/index.html` lines 422-443
+- Wireframe sample words: `/Users/nguyendangkhoa/workspace/personal/vocabulary-flashcard-web/docs/wireframe/index.html` lines 422-443
 
 ## Overview
 - Priority: P0

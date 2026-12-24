@@ -56,7 +56,7 @@ src/
 ### `top-bar.tsx`
 1. Props: `{ children: React.ReactNode }` (theme toggle injected by App).
 2. Fixed top: 0/left:0/right:0, padding 16px 20px, flex space-between, `pointer-events: none`, z-10.
-3. Left: `<span>Lexica</span>` Crimson Pro 22px 600, `pointer-events: auto`, opacity 0.85.
+3. Left: `<span>Vocabulary Flashcard</span>` Crimson Pro 22px 600, `pointer-events: auto`, opacity 0.85.
 4. Right slot: child gets `pointer-events: auto` automatically via inline style on its root.
 
 ### `next-word-button.tsx`

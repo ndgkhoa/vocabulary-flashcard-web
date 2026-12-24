@@ -2,8 +2,8 @@
 
 ## Context Links
 
-- Tech stack: `/Users/nguyendangkhoa/workspace/personal/lexica/docs/tech-stack.md`
-- Design tokens (used in `index.css`): `/Users/nguyendangkhoa/workspace/personal/lexica/docs/design-guidelines.md` §1, §2
+- Tech stack: `/Users/nguyendangkhoa/workspace/personal/vocabulary-flashcard-web/docs/tech-stack.md`
+- Design tokens (used in `index.css`): `/Users/nguyendangkhoa/workspace/personal/vocabulary-flashcard-web/docs/design-guidelines.md` §1, §2
 
 ## Overview
 
@@ -46,7 +46,7 @@
 ## Architecture
 
 ```
-lexica/
+vocabulary-flashcard-web/
 ├── index.html              # fonts + root div
 ├── package.json            # bun deps + lint/format/check scripts
 ├── tsconfig.json           # strict, ESNext
@@ -59,7 +59,7 @@ lexica/
 ├── src/
 │   ├── index.css           # Tailwind + design tokens (light + dark via [data-theme])
 │   ├── main.tsx            # React root
-│   ├── App.tsx             # placeholder "Lexica" until phase 5
+│   ├── App.tsx             # placeholder "Vocabulary Flashcard" until phase 5
 │   └── vite-env.d.ts
 └── docs/                   # already exists
 ```
@@ -83,7 +83,7 @@ lexica/
 
 ## Implementation Steps
 
-1. `bun create vite . --template react-ts` (in `/Users/nguyendangkhoa/workspace/personal/lexica`); accept overwrites carefully — keep `docs/`, `plans/`, `.git/`.
+1. `bun create vite . --template react-ts` (in `/Users/nguyendangkhoa/workspace/personal/vocabulary-flashcard-web`); accept overwrites carefully — keep `docs/`, `plans/`, `.git/`.
 2. `bun install` initial deps.
 3. Add Tailwind v4: `bun add -D tailwindcss @tailwindcss/vite`. Wire into `vite.config.ts` via `tailwindcss()` plugin.
    3a. Add Biome v2: `bun add -D @biomejs/biome`. Init: `bunx biome init`. Replace generated `biome.json` with:
@@ -121,9 +121,9 @@ lexica/
    - `@media (prefers-reduced-motion)` rule
 5. Update `index.html`:
    - `<html lang="en" data-theme="light">`
-   - `<title>Lexica</title>`
+   - `<title>Vocabulary Flashcard</title>`
    - Google Fonts preconnect + Crimson Pro + IBM Plex Sans (Vietnamese subset) link.
-6. Replace `src/App.tsx` with a placeholder showing "Lexica" centered (using Tailwind only) — verifies fonts + tokens.
+6. Replace `src/App.tsx` with a placeholder showing "Vocabulary Flashcard" centered (using Tailwind only) — verifies fonts + tokens.
 7. Update `src/main.tsx` to import `./index.css`.
 8. Verify TS strict in `tsconfig.json`: `"strict": true`, `"target": "ESNext"`, `"jsx": "react-jsx"`.
    8a. Add import alias in `tsconfig.json` (`compilerOptions`):
@@ -139,7 +139,7 @@ lexica/
  `
 9. Run `bun run dev` — confirm:
    - Page loads at `localhost:5173`
-   - "Lexica" displayed in Crimson Pro
+   - "Vocabulary Flashcard" displayed in Crimson Pro
    - Background uses `--color-bg`
 10. Run `bun run build` — must succeed with zero errors.
 
@@ -150,7 +150,7 @@ lexica/
 - [x] Configure Biome (`biome.json`), add lint/format/check scripts
 - [x] Author `index.css` with full design tokens (light + dark), Biome-formatted
 - [x] Wire Google Fonts in `index.html`
-- [x] Placeholder `App.tsx` rendering "Lexica"
+- [x] Placeholder `App.tsx` rendering "Vocabulary Flashcard"
 - [x] Configure `@/` import alias in `tsconfig.app.json` + `vite.config.ts`
 - [x] Verify `bun run dev` serves correctly (visual check)
 - [x] Pre-commit gate: `bun run build` ✓ (190KB bundle), `bun run lint` ✓, `bun run check` ✓
@@ -158,7 +158,7 @@ lexica/
 
 ## Success Criteria
 
-- `bun run dev` starts without warnings; page shows styled "Lexica".
+- `bun run dev` starts without warnings; page shows styled "Vocabulary Flashcard".
 - Inspecting `<html>` shows `data-theme="light"`.
 - DevTools confirms Crimson Pro font loaded (network tab).
 - `bun run build` produces `dist/` cleanly.

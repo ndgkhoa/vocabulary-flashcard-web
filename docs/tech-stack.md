@@ -1,4 +1,4 @@
-# Tech Stack — Lexica
+# Tech Stack — Vocabulary Flashcard
 
 ## Core
 - **React 19.2.5** + **TypeScript ^6.0.2** — component model, type safety (TS 6 defaults strict mode, ESNext target)

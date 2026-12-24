@@ -1,5 +1,5 @@
 ---
-title: "Lexica Flashcard App Implementation"
+title: "Vocabulary Flashcard App Implementation"
 description: "Single-screen React vocabulary flashcard app with 3D flip, TTS, dark mode."
 status: complete
 priority: P2
@@ -9,14 +9,14 @@ tags: [react, typescript, vite, tailwind, flashcards]
 created: 2026-05-04
 ---
 
-# Lexica Implementation Plan
+# Vocabulary Flashcard Implementation Plan
 
 Greenfield React vocabulary flashcard app. Single screen, centered card, 3D flip on tap, auto-TTS via Web Speech API, dark mode persisted to localStorage. Stack: React 19 + TS 6 + Vite 8 + Bun + Tailwind v4 + CSS Modules (flip only).
 
 ## Reference Docs
-- Design spec: `/Users/nguyendangkhoa/workspace/personal/lexica/docs/design-guidelines.md`
-- Tech stack: `/Users/nguyendangkhoa/workspace/personal/lexica/docs/tech-stack.md`
-- Wireframe (working reference impl): `/Users/nguyendangkhoa/workspace/personal/lexica/docs/wireframe/index.html`
+- Design spec: `/Users/nguyendangkhoa/workspace/personal/vocabulary-flashcard-web/docs/design-guidelines.md`
+- Tech stack: `/Users/nguyendangkhoa/workspace/personal/vocabulary-flashcard-web/docs/tech-stack.md`
+- Wireframe (working reference impl): `/Users/nguyendangkhoa/workspace/personal/vocabulary-flashcard-web/docs/wireframe/index.html`
 
 ## Phases
 

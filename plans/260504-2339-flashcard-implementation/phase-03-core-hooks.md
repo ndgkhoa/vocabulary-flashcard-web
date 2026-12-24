@@ -15,7 +15,7 @@
 - **Shuffle queue**: Fisher-Yates over indices, excluding current. Refill on exhaustion. Must NOT mutate input array.
 - **Speech voiceschanged fix**: voices may be empty on first `getVoices()`. Listen to `voiceschanged` and retry once. Never use `setTimeout`.
 - **Speech state**: track `isPlaying` via `onstart` / `onend` / `onerror` callbacks. Always call `cancel()` before `speak()` to avoid queueing.
-- **Theme persistence**: `localStorage.getItem('lexica-theme')`; fallback to `prefers-color-scheme`. Sync to `<html data-theme>` via `useEffect`.
+- **Theme persistence**: `localStorage.getItem('theme')`; fallback to `prefers-color-scheme`. Sync to `<html data-theme>` via `useEffect`.
 - Hooks return stable callback refs via `useCallback` so consumers can include them in deps without infinite loops.
 
 ## Requirements
@@ -71,9 +71,9 @@ All hook files import using `@/` alias, e.g. `import type { Word } from '@/types
 1. Signature: `useTheme(): { theme: 'light' | 'dark'; toggle: () => void }`.
 2. Init via lazy `useState(() => ...)`:
    - SSR guard: `typeof window === 'undefined'` → return `'light'`.
-   - Read `localStorage.getItem('lexica-theme')`; if `'light' | 'dark'` use it.
+   - Read `localStorage.getItem('theme')`; if `'light' | 'dark'` use it.
    - Else `window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'`.
-3. `useEffect` on `theme` change: `document.documentElement.setAttribute('data-theme', theme)` + `localStorage.setItem('lexica-theme', theme)`.
+3. `useEffect` on `theme` change: `document.documentElement.setAttribute('data-theme', theme)` + `localStorage.setItem('theme', theme)`.
 4. `toggle` via `useCallback`: `setTheme(t => t === 'dark' ? 'light' : 'dark')`.
 
 ## Todo
